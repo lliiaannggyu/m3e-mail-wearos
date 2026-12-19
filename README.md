@@ -112,3 +112,9 @@ flutter build apk --release --obfuscate \
   后续可接入 `flutter_secure_storage` 加密。
 - Release 包为 debug 演示签名；正式上架需换正式 keystore。
 - 应用内更新下载的是 **arm64 分包**，且依赖系统允许「安装未知来源应用」。
+
+## 许可
+
+本项目以 [GNU Affero General Public License v3.0](LICENSE)（AGPL-3.0）发布，详见 [LICENSE](LICENSE)。
+
+所依赖的第三方组件（如 `material_3_expressive` 等）仍遵循各自的原始许可。
